@@ -1,0 +1,15 @@
+{
+  "name": "apex-mcp-demo",
+  "version": "1.0.0",
+  "description": "APEX + MCP + Claude demo — natural language queries against Oracle ADB",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "demo": "node --env-file=.env server-custom.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "express": "^5.2.0"
+  }
+}

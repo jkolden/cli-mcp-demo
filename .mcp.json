@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "oracle-db": {
+      "command": "C:/Users/johnk/AppData/Local/Microsoft/WinGet/Packages/Oracle.SQLcl_Microsoft.Winget.Source_8wekyb3d8bbwe/sqlcl/bin/sql.exe",
+      "args": ["-thin", "-mcp"],
+      "env": {
+        "JAVA_HOME": "C:/Program Files/Java/jdk-21.0.11"
+      }
+    }
+  }
+}
